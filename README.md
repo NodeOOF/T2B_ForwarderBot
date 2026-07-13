@@ -1,3 +1,5 @@
+<div dir="rtl" lang="fa">
+
 # T2B Forwarder Bot
 
 ربات فوروارد پیام از کانال تلگرام به کانال بله روی Cloudflare Workers.
@@ -149,3 +151,5 @@ Worker هر 1 دقیقه خودکار اجرا میشه و پیام‌های ج�
 ## لایسنس
 
 MIT
+
+</div>
