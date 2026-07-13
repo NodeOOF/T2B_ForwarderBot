@@ -1,0 +1,30 @@
+name = "t2b-forwarder-bot"
+main = "index.js"
+compatibility_date = "2026-07-13"
+account_id = "YOUR_CLOUDFLARE_ACCOUNT_ID"
+
+# ==================== Observability (Logs) ====================
+[observability]
+enabled = true
+
+[observability.logs]
+enabled = true
+persist = true
+invocation_logs = true
+
+# ==================== D1 Database ====================
+[[d1_databases]]
+binding = "DB"
+database_name = "forwarder-db"
+database_id = "YOUR_D1_DATABASE_ID"
+
+# ==================== Cron Trigger ====================
+[triggers]
+crons = ["*/1 * * * *"]
+
+# ==================== Environment Variables ====================
+[vars]
+TELEGRAM_BOT_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN"
+BALE_BOT_TOKEN = "YOUR_BALE_BOT_TOKEN"
+TELEGRAM_CHANNEL_ID = "YOUR_TELEGRAM_CHANNEL_ID"
+BALE_CHANNEL_ID = "YOUR_BALE_CHANNEL_ID"
